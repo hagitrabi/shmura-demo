@@ -1,0 +1,12 @@
+:HL["/shmura-demo/_next/static/chunks/35mokky48x79s.css","style"]
+:HL["/shmura-demo/_next/static/media/8de5819339d1ade6-s.p.0cstok6c0-zgz.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/shmura-demo/_next/static/media/946cb5ab7b910ae4-s.p.1u-ocyk_9uhm9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/shmura-demo/_next/static/media/9498b07a2fb3e1fd-s.p.3tvwt7j6z_qzs.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/shmura-demo/_next/static/media/af20f594d26ec4fd-s.p.06674-1f_j6ex.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/shmura-demo/_next/static/media/d2227dca8209ee8a-s.p.2f30kk_ogn2zg.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/shmura-demo/_next/static/media/d8e345c31c2fdef7-s.p.1oulac2_j1p2s.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/shmura-demo/_next/static/media/ebcb082511993a3f-s.p.2i64gmnnd12jm.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/shmura-demo/_next/static/media/f595011b4d8c1509-s.p.0xw0t0hr1xcps.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/shmura-demo/_next/static/chunks/06o6egau85lq5.css","style"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"TOotMH14Dri5uGL0Yv2ZF","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

@@ -1,0 +1,4 @@
+:HL["/shmura-demo/_next/static/chunks/35mokky48x79s.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"TOotMH14Dri5uGL0Yv2ZF","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

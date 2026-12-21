@@ -1,0 +1,38 @@
+1:"$Sreact.fragment"
+2:"/shmura-demo/_next/static/chunks/12zzghlqdi8c5.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+6:"/shmura-demo/_next/static/chunks/3cng9afmem0s_.js"
+7:I[53501,["$2","$6"],"default"]
+8:I[35628,["$2","$6"],"default"]
+9:I[69006,["$2","$6"],"default"]
+a:I[57525,["$2","$6"],"Closeup"]
+b:I[57525,["$2","$6"],"Memories"]
+c:I[33744,["$2","$6"],"default"]
+d:I[57525,["$2","$6"],"Ready"]
+e:I[57525,["$2","$6"],"Hands"]
+f:I[57525,["$2","$6"],"Faq"]
+10:I[57525,["$2","$6"],"Footer"]
+11:I[97367,["$2"],"OutletBoundary"]
+12:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[97367,["$2"],"$14"]
+17:"MetadataBoundary"
+18:I[97367,["$2"],"$17"]
+1a:I[68027,["$2"],"default",1]
+:HL["/shmura-demo/_next/static/chunks/35mokky48x79s.css","style"]
+:HL["/shmura-demo/_next/static/media/8de5819339d1ade6-s.p.0cstok6c0-zgz.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/shmura-demo/_next/static/media/946cb5ab7b910ae4-s.p.1u-ocyk_9uhm9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/shmura-demo/_next/static/media/9498b07a2fb3e1fd-s.p.3tvwt7j6z_qzs.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/shmura-demo/_next/static/media/af20f594d26ec4fd-s.p.06674-1f_j6ex.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/shmura-demo/_next/static/media/d2227dca8209ee8a-s.p.2f30kk_ogn2zg.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/shmura-demo/_next/static/media/d8e345c31c2fdef7-s.p.1oulac2_j1p2s.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/shmura-demo/_next/static/media/ebcb082511993a3f-s.p.2i64gmnnd12jm.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/shmura-demo/_next/static/media/f595011b4d8c1509-s.p.0xw0t0hr1xcps.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/shmura-demo/_next/static/chunks/06o6egau85lq5.css","style"]
+5:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[[["$","a",null,{"className":"skip","href":"#main","children":"דלגו לתוכן"}],["$","$L7",null,{}],["$","main",null,{"id":"main","children":[["$","$L8",null,{}],["$","$L9",null,{}],["$","$La",null,{}],["$","$Lb",null,{}],["$","$Lc",null,{}],["$","$Ld",null,{}],["$","$Le",null,{}],["$","$Lf",null,{}]]}],["$","$L10",null,{}]],[["$","link","0",{"rel":"stylesheet","href":"/shmura-demo/_next/static/chunks/06o6egau85lq5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/shmura-demo/_next/static/chunks/3cng9afmem0s_.js","async":true,"nonce":"$undefined"}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":false,"v":null}}]]
+0:{"P":null,"c":["",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/shmura-demo/_next/static/chunks/35mokky48x79s.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/shmura-demo/_next/static/chunks/12zzghlqdi8c5.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"he","dir":"rtl","suppressHydrationWarning":true,"className":"hijDcG_variable G5Z0-W_variable Nq00SG_variable","children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"if(document.visibilityState==='visible'&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.dataset.intro=''"}}]}],["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}],"p":false,"v":null},"c":"$Q5"},"h":{"r":["$","$1","h",{"children":[null,["$","$L15",null,{"children":"$L16"}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":"$L19"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$1a",[["$","link","0",{"rel":"stylesheet","href":"/shmura-demo/_next/static/chunks/35mokky48x79s.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"TOotMH14Dri5uGL0Yv2ZF"}
+16:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#F1E6D4"}]]
+1b:I[27201,["$2"],"IconMark"]
+13:null
+19:[["$","title","0",{"children":"שמורה · בושם מהזיכרון שלך | אתר הדגמה"}],["$","meta","1",{"name":"description","content":"בוחרים 3 זיכרונות מהארץ, מקבלים 3 דוגמיות ב-89 ₪ עם משלוח, ובוחרים אחת שתהפוך לבקבוק 50 מ\"ל. אתר הדגמה."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"שמורה · איזה ריח יש לזיכרון שלך?"}],["$","meta","4",{"property":"og:description","content":"3 זיכרונות מהארץ הופכים לבקבוק בושם אחד. שלך."}],["$","meta","5",{"property":"og:url","content":"https://hagitrabi.github.io/shmura-demo/"}],["$","meta","6",{"property":"og:site_name","content":"SHMURA"}],["$","meta","7",{"property":"og:locale","content":"he_IL"}],["$","meta","8",{"property":"og:image","content":"https://hagitrabi.github.io/shmura-demo/og.jpg"}],["$","meta","9",{"property":"og:image:width","content":"1200"}],["$","meta","10",{"property":"og:image:height","content":"630"}],["$","meta","11",{"property":"og:image:alt","content":"בקבוק הבושם של שמורה"}],["$","meta","12",{"property":"og:type","content":"website"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"שמורה · איזה ריח יש לזיכרון שלך?"}],["$","meta","15",{"name":"twitter:description","content":"3 זיכרונות מהארץ הופכים לבקבוק בושם אחד. שלך."}],["$","meta","16",{"name":"twitter:image","content":"https://hagitrabi.github.io/shmura-demo/og.jpg"}],["$","meta","17",{"name":"twitter:image:alt","content":"בקבוק הבושם של שמורה"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/shmura-demo/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L1b","21",{}]]
